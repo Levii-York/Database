@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar console · Edu Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="app-body">
+  <header class="topbar">
+    <div class="brand-mark">
+      <span class="crest crest-small" aria-hidden="true">EA</span>
+      <div>
+        <p class="eyebrow">Edu Admin</p>
+        <strong>Registrar console</strong>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <p id="admin-label" class="admin-label">Loading account…</p>
+      <button type="button" id="logout-button" class="ghost">Sign out</button>
+    </div>
+  </header>
+
+  <main class="console">
+    <section class="welcome">
+      <h1 id="welcome-title">Campus records</h1>
+      <p>Figures below are read from the SQLite database named in <code>config/database.json</code>.</p>
+    </section>
+
+    <section class="stat-row" aria-label="Record counts">
+      <article class="stat-card">
+        <p>Students</p>
+        <strong id="stat-students">—</strong>
+      </article>
+      <article class="stat-card">
+        <p>Enrolled</p>
+        <strong id="stat-enrolled">—</strong>
+      </article>
+      <article class="stat-card">
+        <p>Courses</p>
+        <strong id="stat-courses">—</strong>
+      </article>
+    </section>
+
+    <section class="record-grid">
+      <article class="panel">
+        <header class="panel-head">
+          <h2>Students</h2>
+        </header>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Student no.</th>
+                <th>Name</th>
+                <th>Program</th>
+                <th>Year</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="student-rows">
+              <tr><td colspan="5">Loading records…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <aside class="panel">
+        <header class="panel-head">
+          <h2>Courses</h2>
+        </header>
+        <ul id="course-list" class="course-list">
+          <li>Loading catalog…</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

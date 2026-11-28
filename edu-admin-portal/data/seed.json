@@ -1,0 +1,58 @@
+{
+  "admin": {
+    "name": "Elena Cruz",
+    "email": "admin@edu.local",
+    "password": "Admin@1234",
+    "role": "Registrar"
+  },
+  "students": [
+    {
+      "studentNo": "2024-0142",
+      "fullName": "Miguel Santos",
+      "program": "BS Computer Science",
+      "yearLevel": 2,
+      "status": "Enrolled"
+    },
+    {
+      "studentNo": "2023-0881",
+      "fullName": "Amina Rahman",
+      "program": "BS Education",
+      "yearLevel": 3,
+      "status": "Enrolled"
+    },
+    {
+      "studentNo": "2025-0034",
+      "fullName": "Jonah Reyes",
+      "program": "BA English",
+      "yearLevel": 1,
+      "status": "Enrolled"
+    },
+    {
+      "studentNo": "2022-1109",
+      "fullName": "Priya Nair",
+      "program": "BS Nursing",
+      "yearLevel": 4,
+      "status": "Enrolled"
+    },
+    {
+      "studentNo": "2024-0677",
+      "fullName": "Luis Ortega",
+      "program": "BS Computer Science",
+      "yearLevel": 2,
+      "status": "On leave"
+    },
+    {
+      "studentNo": "2023-0415",
+      "fullName": "Hana Kim",
+      "program": "BS Education",
+      "yearLevel": 3,
+      "status": "Enrolled"
+    }
+  ],
+  "courses": [
+    { "code": "EDUC 101", "title": "Foundations of Education", "units": 3 },
+    { "code": "CS 201", "title": "Data Structures", "units": 3 },
+    { "code": "ENG 110", "title": "Academic Writing", "units": 3 },
+    { "code": "NURS 210", "title": "Health Assessment", "units": 4 }
+  ]
+}

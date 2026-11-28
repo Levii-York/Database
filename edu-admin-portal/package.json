@@ -1,0 +1,9 @@
+{
+  "name": "edu-admin-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Education admin login connected to a local SQLite database.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
